@@ -2,23 +2,27 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; 
+    box-sizing: border-box;
 }
 
 /* --- 2. Base Body Styles (THEME UPDATE) --- */
 body {
     /* Main Background Color */
-    background-color: #282C34; 
+    background-color: #282C34;
     /* Code-style font for theme consistency */
-    font-family: 'Inconsolata', monospace; 
+    font-family: 'Inconsolata', monospace;
     line-height: 1.6;
     /* Light text color for high contrast */
-    color: #ABB2BF; 
+    color: #ABB2BF;
 }
 
 /* --- 2B. Heading Typography --- */
-h1, h2, h3, h4 {
-    font-family: 'Montserrat', sans-serif; /* Montserrat for all titles */
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Montserrat', sans-serif;
+    /* Montserrat for all titles */
     line-height: 1.2;
 }
 
@@ -35,10 +39,12 @@ ul {
 
 /* --- 5. Header Styling (THEME UPDATE) --- */
 header {
-    background: #21252b; /* Darker than body */
+    background: #21252b;
+    /* Darker than body */
     color: #ABB2BF;
     padding: 1rem 0;
-    border-bottom: 2px solid #56B6C2; /* Cyan/Aqua accent line */
+    border-bottom: 2px solid #56B6C2;
+    /* Cyan/Aqua accent line */
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -58,7 +64,8 @@ nav {
 nav h1 {
     font-size: 1.8rem;
     font-weight: 700;
-    color: #E5C07B; /* Gold/Yellow for high-level visibility */
+    color: #E5C07B;
+    /* Gold/Yellow for high-level visibility */
 }
 
 /* Nav links */
@@ -78,7 +85,8 @@ nav ul li a {
 
 /* Nav Hover effect (THEME UPDATE) */
 nav ul li a:hover {
-    color: #c678dd; /* Purple Accent */
+    color: #c678dd;
+    /* Purple Accent */
 }
 
 /* --- 6. Home Section (Hero) Styling --- */
@@ -101,7 +109,8 @@ nav ul li a:hover {
 /* The secondary "Hello, I'm..." title (THEME UPDATE) */
 .hero-content h2 {
     font-size: 1.5rem;
-    color: #56B6C2; /* Cyan/Aqua Secondary Header Color */
+    color: #56B6C2;
+    /* Cyan/Aqua Secondary Header Color */
     margin-bottom: 10px;
     font-weight: 400;
 }
@@ -110,7 +119,8 @@ nav ul li a:hover {
 .hero-content h1 {
     font-size: 3.5rem;
     font-weight: 800;
-    color: #E5C07B; /* Gold/Yellow */
+    color: #E5C07B;
+    /* Gold/Yellow */
     line-height: 1.1;
     margin-bottom: 20px;
 }
@@ -125,9 +135,11 @@ nav ul li a:hover {
 .certifications {
     margin-top: 30px;
     padding: 20px;
-    background: #21252b; /* Darker than body */
+    background: #21252b;
+    /* Darker than body */
     border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); /* Stronger shadow for depth */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    /* Stronger shadow for depth */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -136,7 +148,8 @@ nav ul li a:hover {
 /* Certification H3 (THEME UPDATE) */
 .certifications h3 {
     font-size: 1.2rem;
-    color: #c678dd; /* Purple Accent */
+    color: #c678dd;
+    /* Purple Accent */
     margin-bottom: 15px;
 }
 
@@ -146,12 +159,12 @@ nav ul li a:hover {
     height: auto;
     margin: 0 10px 10px 10px;
     border-radius: 5px;
-    border: 1px solid #c678dd; /* Purple border for badge */
 }
 
 /* Styling for the Credly link (THEME UPDATE) */
 .certifications a {
-    color: #56B6C2; /* Cyan/Aqua Secondary Accent */
+    color: #56B6C2;
+    /* Cyan/Aqua Secondary Accent */
     font-weight: 600;
     margin-top: 10px;
 }
@@ -165,27 +178,31 @@ nav ul li a:hover {
     padding: 80px 20px;
     margin: 0 auto;
     max-width: 1200px;
-    background-color: #21252b; /* Darker Card Background */
+    background-color: #21252b;
+    /* Darker Card Background */
     border-radius: 10px;
-    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5); /* Deep shadow */
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+    /* Deep shadow */
     margin-bottom: 40px;
 }
 
 .content-section:nth-child(even) {
-    background-color: #242931; /* Subtle shade difference */
+    background-color: #242931;
+    /* Subtle shade difference */
 }
 
 /* H2 Title (THEME UPDATE) */
 .content-section h2 {
     font-size: 2.2rem;
-    color: #56B6C2; /* Cyan/Aqua Secondary Header Color */
-    text-align: center;
+    color: #56B6C2;
+    /* Cyan/Aqua Secondary Header Color */
+    text-align:center;
     margin-bottom: 40px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #c678dd; /* Purple Accent Underline */
+    border-bottom: 2px solid #c678dd;
+    /* Purple Accent Underline */
     display: inline-block;
     width: auto;
-    max-width: 80%;
     margin-left: auto;
     margin-right: auto;
 }
@@ -199,10 +216,12 @@ nav ul li a:hover {
 }
 
 .story-path {
-    background: #282C34; /* Same as body for smooth look */
+    background: #282C34;
+    /* Same as body for smooth look */
     padding: 25px;
     border-radius: 8px;
-    border-left: 5px solid #c678dd; /* Purple Accent */
+    border-left: 5px solid #c678dd;
+    /* Purple Accent */
     transition: transform 0.3s ease;
 }
 
@@ -212,7 +231,8 @@ nav ul li a:hover {
 }
 
 .story-path h3 {
-    color: #E5C07B; /* Gold/Yellow Title */
+    color: #E5C07B;
+    /* Gold/Yellow Title */
     font-size: 1.4rem;
     margin-bottom: 15px;
 }
@@ -220,7 +240,8 @@ nav ul li a:hover {
 .about-quote {
     text-align: center;
     font-style: italic;
-    color: #56B6C2; /* Cyan/Aqua for quote */
+    color: #56B6C2;
+    /* Cyan/Aqua for quote */
     font-size: 1.1rem;
     padding-top: 20px;
     border-top: 1px dashed #ABB2BF;
@@ -229,16 +250,17 @@ nav ul li a:hover {
 /* --- 10. Workday Case Studies Styling (THEME UPDATE) --- */
 .case-studies-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 35px;
     margin-top: 20px;
 }
 
 .case-study {
-    background: #282C34; /* Darker than content section */
+    background: #282C34;
+    /* Darker than content section */
     border: 1px solid #3e4451;
     border-radius: 10px;
-    overflow: hidden; 
+    overflow: hidden;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     transition: box-shadow 0.3s ease;
 }
@@ -249,8 +271,10 @@ nav ul li a:hover {
 
 /* Case Study Header (THEME UPDATE) */
 .case-study h3 {
-    background-color: #3e4451; /* Medium Dark Header */
-    color: #c678dd; /* Purple Accent */
+    background-color: #3e4451;
+    /* Medium Dark Header */
+    color: #c678dd;
+    /* Purple Accent */
     padding: 15px;
     font-size: 1.3rem;
     margin-bottom: 0;
@@ -261,7 +285,8 @@ nav ul li a:hover {
 }
 
 .study-detail h4 {
-    color: #E5C07B; /* Gold/Yellow Subtitle */
+    color: #E5C07B;
+    /* Gold/Yellow Subtitle */
     font-size: 1.1rem;
     margin-top: 15px;
     margin-bottom: 5px;
@@ -306,7 +331,8 @@ nav ul li a:hover {
 
 /* Specific colors for Behance and ArtStation (THEME UPDATE) */
 .behance {
-    background-color: #56B6C2; /* Cyan/Aqua */
+    background-color: #56B6C2;
+    /* Cyan/Aqua */
     color: #21252b;
 }
 
@@ -316,7 +342,8 @@ nav ul li a:hover {
 }
 
 .artstation {
-    background-color: #c678dd; /* Purple Accent */
+    background-color: #c678dd;
+    /* Purple Accent */
     color: #21252b;
 }
 
@@ -336,13 +363,15 @@ nav ul li a:hover {
 .contact-details {
     flex: 1;
     padding: 20px;
-    background: #282C34; /* Same as body */
+    background: #282C34;
+    /* Same as body */
     border-radius: 8px;
     height: fit-content;
 }
 
 .contact-details h3 {
-    color: #E5C07B; /* Gold/Yellow Title */
+    color: #E5C07B;
+    /* Gold/Yellow Title */
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -358,7 +387,8 @@ nav ul li a:hover {
 
 /* Contact link (THEME UPDATE) */
 .contact-details a {
-    color: #56B6C2; /* Cyan/Aqua Secondary Accent */
+    color: #56B6C2;
+    /* Cyan/Aqua Secondary Accent */
     font-weight: 500;
 }
 
@@ -372,7 +402,8 @@ nav ul li a:hover {
 }
 
 .contact-form-wrapper h3 {
-    color: #E5C07B; /* Gold/Yellow Title */
+    color: #E5C07B;
+    /* Gold/Yellow Title */
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -406,7 +437,8 @@ nav ul li a:hover {
 /* Input focus (THEME UPDATE) */
 .form-group input:focus,
 .form-group textarea:focus {
-    border-color: #c678dd; /* Purple Accent on Focus */
+    border-color: #c678dd;
+    /* Purple Accent on Focus */
     outline: none;
 }
 
@@ -415,8 +447,10 @@ nav ul li a:hover {
     display: block;
     width: 100%;
     padding: 15px;
-    background-color: #c678dd; /* Purple Accent */
-    color: #21252b; /* Dark text for contrast */
+    background-color: #c678dd;
+    /* Purple Accent */
+    color: #21252b;
+    /* Dark text for contrast */
     border: none;
     border-radius: 5px;
     font-size: 1.1rem;
@@ -426,12 +460,14 @@ nav ul li a:hover {
 }
 
 .submit-btn:hover {
-    background-color: #ae6ec2; /* Lighter Purple for Hover */
+    background-color: #ae6ec2;
+    /* Lighter Purple for Hover */
 }
 
 /* --- 13. Footer Styling (THEME UPDATE) --- */
 footer {
-    background: #1a1e24; /* Even darker footer */
+    background: #1a1e24;
+    /* Even darker footer */
     color: #ABB2BF;
     text-align: center;
     padding: 20px 0;
@@ -461,10 +497,10 @@ footer {
 
 /* --- 15. Media Queries: Mobile Phones (Screen size up to 600px) --- */
 @media (max-width: 600px) {
-    
+
     /* Adjust Header/Navigation */
     nav {
-        flex-direction: column; 
+        flex-direction: column;
         align-items: flex-start;
         padding: 10px 20px;
     }
@@ -488,7 +524,7 @@ footer {
     nav ul li a {
         display: block;
         padding: 10px 0;
-        border-bottom: 1px dashed #3e4451; 
+        border-bottom: 1px dashed #3e4451;
     }
 
     /* Adjust Hero Section */
@@ -503,7 +539,7 @@ footer {
     .hero-content p {
         font-size: 1rem;
     }
-    
+
     /* Force all grid layouts to stack into a single column */
     .case-studies-grid,
     .about-grid {
@@ -525,4 +561,18 @@ footer {
     .archive-btn {
         width: 80%;
     }
+}
+
+/* --- 16. Dynamic Background Styling --- */
+#particles-js {
+    position: fixed;
+    /* Fixes the background relative to the viewport */
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    /* CRITICAL: Puts it behind all other content */
+    background-color: #282C34;
+    /* Ensure it covers the body color */
 }
