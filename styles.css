@@ -5,6 +5,11 @@
     box-sizing: border-box;
 }
 
+/* --- 1B. Smooth Scrolling (NEW ADDITION) --- */
+html {
+    scroll-behavior: smooth;
+}
+
 /* --- 2. Base Body Styles (THEME UPDATE) --- */
 body {
     /* Main Background Color */
