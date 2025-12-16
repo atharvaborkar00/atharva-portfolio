@@ -2,15 +2,18 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /* Ensures padding/border don't increase element size */
+    box-sizing: border-box; 
 }
 
-/* --- 2. Base Body Styles (UPDATED FONT) --- */
+/* --- 2. Base Body Styles (THEME UPDATE) --- */
 body {
-    font-family: 'Roboto', sans-serif; /* Roboto for easy-to-read body text */
+    /* Main Background Color */
+    background-color: #282C34; 
+    /* Code-style font for theme consistency */
+    font-family: 'Inconsolata', monospace; 
     line-height: 1.6;
-    color: #333;
-    background-color: #f9f9f9;
+    /* Light text color for high contrast */
+    color: #ABB2BF; 
 }
 
 /* --- 2B. Heading Typography --- */
@@ -30,18 +33,18 @@ ul {
     list-style: none;
 }
 
-/* --- 5. Header Styling --- */
+/* --- 5. Header Styling (THEME UPDATE) --- */
 header {
-    background: #ffffff;
-    color: #333;
+    background: #21252b; /* Darker than body */
+    color: #ABB2BF;
     padding: 1rem 0;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 2px solid #56B6C2; /* Cyan/Aqua accent line */
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
-/* A container to keep the nav content centered and spaced */
+/* Nav container */
 nav {
     display: flex;
     justify-content: space-between;
@@ -51,14 +54,14 @@ nav {
     padding: 0 20px;
 }
 
-/* Style the site title/name (Updated Color) */
+/* Site title/name (THEME UPDATE) */
 nav h1 {
     font-size: 1.8rem;
     font-weight: 700;
-    color: #1a202c; /* Deep Navy/Black */
+    color: #E5C07B; /* Gold/Yellow for high-level visibility */
 }
 
-/* Style the list of navigation links */
+/* Nav links */
 nav ul {
     display: flex;
 }
@@ -73,9 +76,9 @@ nav ul li a {
     transition: color 0.3s ease;
 }
 
-/* Hover effect for links (Updated Accent Color) */
+/* Nav Hover effect (THEME UPDATE) */
 nav ul li a:hover {
-    color: #00b4a4; /* Vibrant Teal Accent */
+    color: #c678dd; /* Purple Accent */
 }
 
 /* --- 6. Home Section (Hero) Styling --- */
@@ -95,18 +98,19 @@ nav ul li a:hover {
     margin-bottom: 40px;
 }
 
-/* The secondary "Hello, I'm..." title */
+/* The secondary "Hello, I'm..." title (THEME UPDATE) */
 .hero-content h2 {
     font-size: 1.5rem;
-    color: #6c7a89;
+    color: #56B6C2; /* Cyan/Aqua Secondary Header Color */
     margin-bottom: 10px;
-    font-weight: 300;
+    font-weight: 400;
 }
 
-/* The massive, impactful main title (Updated Color) */
+/* The massive, impactful main title (THEME UPDATE) */
 .hero-content h1 {
     font-size: 3.5rem;
-    color: #1a202c; /* Deep Navy/Black */
+    font-weight: 800;
+    color: #E5C07B; /* Gold/Yellow */
     line-height: 1.1;
     margin-bottom: 20px;
 }
@@ -114,25 +118,25 @@ nav ul li a:hover {
 /* The descriptive paragraph */
 .hero-content p {
     font-size: 1.25rem;
-    color: #555;
+    color: #ABB2BF;
 }
 
-/* --- 7. Certifications Badge Area Styling --- */
+/* --- 7. Certifications Badge Area Styling (THEME UPDATE) --- */
 .certifications {
     margin-top: 30px;
     padding: 20px;
-    background: #ffffff;
+    background: #21252b; /* Darker than body */
     border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); /* Stronger shadow for depth */
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-/* Certification H3 (Updated Accent Color) */
+/* Certification H3 (THEME UPDATE) */
 .certifications h3 {
     font-size: 1.2rem;
-    color: #00b4a4; /* Vibrant Teal Accent */
+    color: #c678dd; /* Purple Accent */
     margin-bottom: 15px;
 }
 
@@ -142,11 +146,12 @@ nav ul li a:hover {
     height: auto;
     margin: 0 10px 10px 10px;
     border-radius: 5px;
+    border: 1px solid #c678dd; /* Purple border for badge */
 }
 
-/* Styling for the Credly link (Updated Accent Color) */
+/* Styling for the Credly link (THEME UPDATE) */
 .certifications a {
-    color: #00b4a4; /* Vibrant Teal Accent */
+    color: #56B6C2; /* Cyan/Aqua Secondary Accent */
     font-weight: 600;
     margin-top: 10px;
 }
@@ -155,29 +160,29 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
-/* --- 8. General Content Section Styling --- */
+/* --- 8. General Content Section Styling (THEME UPDATE) --- */
 .content-section {
     padding: 80px 20px;
     margin: 0 auto;
     max-width: 1200px;
-    background-color: #ffffff;
+    background-color: #21252b; /* Darker Card Background */
     border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5); /* Deep shadow */
     margin-bottom: 40px;
 }
 
 .content-section:nth-child(even) {
-    background-color: #fcfcfc;
+    background-color: #242931; /* Subtle shade difference */
 }
 
-/* H2 (Updated Color and Accent) */
+/* H2 Title (THEME UPDATE) */
 .content-section h2 {
     font-size: 2.2rem;
-    color: #1a202c; /* Deep Navy/Black */
+    color: #56B6C2; /* Cyan/Aqua Secondary Header Color */
     text-align: center;
     margin-bottom: 40px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #00b4a4; /* Vibrant Teal Accent */
+    border-bottom: 2px solid #c678dd; /* Purple Accent Underline */
     display: inline-block;
     width: auto;
     max-width: 80%;
@@ -185,7 +190,7 @@ nav ul li a:hover {
     margin-right: auto;
 }
 
-/* --- 9. The Story Section Styling --- */
+/* --- 9. The Story Section Styling (THEME UPDATE) --- */
 .about-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -194,20 +199,20 @@ nav ul li a:hover {
 }
 
 .story-path {
-    background: #f7f7f7;
+    background: #282C34; /* Same as body for smooth look */
     padding: 25px;
     border-radius: 8px;
-    border-left: 5px solid #00b4a4; /* Vibrant Teal Accent */
+    border-left: 5px solid #c678dd; /* Purple Accent */
     transition: transform 0.3s ease;
 }
 
 .story-path:hover {
     transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
 }
 
 .story-path h3 {
-    color: #1a202c; /* Deep Navy/Black */
+    color: #E5C07B; /* Gold/Yellow Title */
     font-size: 1.4rem;
     margin-bottom: 15px;
 }
@@ -215,13 +220,13 @@ nav ul li a:hover {
 .about-quote {
     text-align: center;
     font-style: italic;
-    color: #6c7a89;
+    color: #56B6C2; /* Cyan/Aqua for quote */
     font-size: 1.1rem;
     padding-top: 20px;
-    border-top: 1px dashed #ddd;
+    border-top: 1px dashed #ABB2BF;
 }
 
-/* --- 10. Workday Case Studies Styling --- */
+/* --- 10. Workday Case Studies Styling (THEME UPDATE) --- */
 .case-studies-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
@@ -230,22 +235,22 @@ nav ul li a:hover {
 }
 
 .case-study {
-    background: #ffffff;
-    border: 1px solid #e0e0e0;
+    background: #282C34; /* Darker than content section */
+    border: 1px solid #3e4451;
     border-radius: 10px;
     overflow: hidden; 
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     transition: box-shadow 0.3s ease;
 }
 
 .case-study:hover {
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.7);
 }
 
-/* Case Study Header (Updated Color) */
+/* Case Study Header (THEME UPDATE) */
 .case-study h3 {
-    background-color: #1a202c; /* Deep Navy/Black Header */
-    color: white;
+    background-color: #3e4451; /* Medium Dark Header */
+    color: #c678dd; /* Purple Accent */
     padding: 15px;
     font-size: 1.3rem;
     margin-bottom: 0;
@@ -256,7 +261,7 @@ nav ul li a:hover {
 }
 
 .study-detail h4 {
-    color: #1a202c; /* Deep Navy/Black */
+    color: #E5C07B; /* Gold/Yellow Subtitle */
     font-size: 1.1rem;
     margin-top: 15px;
     margin-bottom: 5px;
@@ -265,18 +270,18 @@ nav ul li a:hover {
 
 .study-detail p {
     font-size: 0.95rem;
-    color: #555;
+    color: #ABB2BF;
     margin-bottom: 10px;
 }
 
-/* --- 11. Creative Archive Styling --- */
+/* --- 11. Creative Archive Styling (THEME UPDATE) --- */
 #creative-archive {
     text-align: center;
 }
 
 .section-description {
     font-size: 1.1rem;
-    color: #666;
+    color: #ABB2BF;
     margin-bottom: 30px;
 }
 
@@ -296,31 +301,31 @@ nav ul li a:hover {
     text-transform: uppercase;
     letter-spacing: 1px;
     transition: background-color 0.3s ease, transform 0.2s ease;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
 }
 
-/* Specific colors for Behance (Updated) and ArtStation (Dark) */
+/* Specific colors for Behance and ArtStation (THEME UPDATE) */
 .behance {
-    background-color: #f96200; /* Behance Orange */
-    color: white;
+    background-color: #56B6C2; /* Cyan/Aqua */
+    color: #21252b;
 }
 
 .behance:hover {
-    background-color: #e55900;
+    background-color: #499d9e;
     transform: translateY(-2px);
 }
 
 .artstation {
-    background-color: #131416;
-    color: white;
+    background-color: #c678dd; /* Purple Accent */
+    color: #21252b;
 }
 
 .artstation:hover {
-    background-color: #000000;
+    background-color: #ae6ec2;
     transform: translateY(-2px);
 }
 
-/* --- 12. Contact/Connect Section Styling --- */
+/* --- 12. Contact/Connect Section Styling (THEME UPDATE) --- */
 .contact-container {
     display: flex;
     justify-content: space-between;
@@ -331,13 +336,13 @@ nav ul li a:hover {
 .contact-details {
     flex: 1;
     padding: 20px;
-    background: #f7f7f7;
+    background: #282C34; /* Same as body */
     border-radius: 8px;
     height: fit-content;
 }
 
 .contact-details h3 {
-    color: #1a202c; /* Deep Navy/Black */
+    color: #E5C07B; /* Gold/Yellow Title */
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -351,9 +356,9 @@ nav ul li a:hover {
     line-height: 1.8;
 }
 
-/* Contact link (Updated Accent Color) */
+/* Contact link (THEME UPDATE) */
 .contact-details a {
-    color: #00b4a4; /* Vibrant Teal Accent */
+    color: #56B6C2; /* Cyan/Aqua Secondary Accent */
     font-weight: 500;
 }
 
@@ -367,7 +372,7 @@ nav ul li a:hover {
 }
 
 .contact-form-wrapper h3 {
-    color: #1a202c; /* Deep Navy/Black */
+    color: #E5C07B; /* Gold/Yellow Title */
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -380,7 +385,7 @@ nav ul li a:hover {
     display: block;
     font-weight: 600;
     margin-bottom: 5px;
-    color: #555;
+    color: #ABB2BF;
 }
 
 .form-group input[type="text"],
@@ -388,27 +393,30 @@ nav ul li a:hover {
 .form-group textarea {
     width: 100%;
     padding: 12px;
-    border: 1px solid #ccc;
+    /* Input field colors */
+    border: 1px solid #3e4451;
+    background-color: #282C34;
+    color: #ABB2BF;
     border-radius: 5px;
     font-size: 1rem;
     box-sizing: border-box;
     transition: border-color 0.3s ease;
 }
 
-/* Input focus (Updated Accent Color) */
+/* Input focus (THEME UPDATE) */
 .form-group input:focus,
 .form-group textarea:focus {
-    border-color: #00b4a4; /* Vibrant Teal Accent */
+    border-color: #c678dd; /* Purple Accent on Focus */
     outline: none;
 }
 
-/* Submit button (Updated Accent Color) */
+/* Submit button (THEME UPDATE) */
 .submit-btn {
     display: block;
     width: 100%;
     padding: 15px;
-    background-color: #00b4a4; /* Vibrant Teal Accent */
-    color: white;
+    background-color: #c678dd; /* Purple Accent */
+    color: #21252b; /* Dark text for contrast */
     border: none;
     border-radius: 5px;
     font-size: 1.1rem;
@@ -418,17 +426,18 @@ nav ul li a:hover {
 }
 
 .submit-btn:hover {
-    background-color: #008f82; /* Darker Teal for Hover */
+    background-color: #ae6ec2; /* Lighter Purple for Hover */
 }
 
-/* --- 13. Footer Styling --- */
+/* --- 13. Footer Styling (THEME UPDATE) --- */
 footer {
-    background: #333;
-    color: white;
+    background: #1a1e24; /* Even darker footer */
+    color: #ABB2BF;
     text-align: center;
     padding: 20px 0;
     font-size: 0.9rem;
     margin-top: 50px;
+    border-top: 2px solid #56B6C2;
 }
 
 /* --- 14. Media Queries: Adjustments for Tablets (Screen size up to 1000px) --- */
@@ -446,8 +455,6 @@ footer {
     /* Adjust the three-column grids to look better on a smaller width */
     .case-studies-grid,
     .about-grid {
-        /* This will let the grid items wrap onto new lines if necessary, 
-            but still try to maintain two columns */
         grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     }
 }
@@ -457,8 +464,8 @@ footer {
     
     /* Adjust Header/Navigation */
     nav {
-        flex-direction: column; /* Stack name and links vertically */
-        align-items: flex-start; /* Align everything to the left */
+        flex-direction: column; 
+        align-items: flex-start;
         padding: 10px 20px;
     }
 
@@ -467,8 +474,8 @@ footer {
     }
 
     nav ul {
-        flex-direction: column; /* Stack the links themselves vertically */
-        width: 100%; /* Make the link list span full width */
+        flex-direction: column;
+        width: 100%;
     }
 
     nav ul li {
@@ -477,15 +484,16 @@ footer {
         width: 100%;
     }
 
+    /* THEME UPDATE: Border on Nav links */
     nav ul li a {
-        display: block; /* Make links fill the list item width for easier tapping */
+        display: block;
         padding: 10px 0;
-        border-bottom: 1px dashed #eee;
+        border-bottom: 1px dashed #3e4451; 
     }
 
     /* Adjust Hero Section */
     .hero-content h1 {
-        font-size: 2rem; /* Make the main title smaller */
+        font-size: 2rem;
     }
 
     .hero-content h2 {
@@ -499,22 +507,22 @@ footer {
     /* Force all grid layouts to stack into a single column */
     .case-studies-grid,
     .about-grid {
-        grid-template-columns: 1fr; /* Single column */
+        grid-template-columns: 1fr;
     }
 
     /* Adjust Contact Section */
     .contact-container {
-        flex-direction: column; /* Stack the contact details and form vertically */
+        flex-direction: column;
         gap: 30px;
     }
 
     /* Adjust Archive Section */
     .archive-links {
-        flex-direction: column; /* Stack the buttons vertically */
+        flex-direction: column;
         align-items: center;
     }
 
     .archive-btn {
-        width: 80%; /* Make buttons wider for easier mobile tapping */
+        width: 80%;
     }
 }
