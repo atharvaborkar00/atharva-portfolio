@@ -2,115 +2,91 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-    /* Ensures padding/border don't increase element size */
+    box-sizing: border-box; /* Ensures padding/border don't increase element size */
 }
 
-/* --- 2. Base Body Styles --- */
+/* --- 2. Base Body Styles (UPDATED FONT) --- */
 body {
-    font-family: 'Arial', sans-serif;
-    /* A simple, common font - we can update this later */
+    font-family: 'Roboto', sans-serif; /* Roboto for easy-to-read body text */
     line-height: 1.6;
-    /* Improves readability */
     color: #333;
-    /* Dark gray text color */
-    background-color: #f4f4f4;
-    /* Light gray background for the entire site */
+    background-color: #f9f9f9;
+}
+
+/* --- 2B. Heading Typography --- */
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif; /* Montserrat for all titles */
+    line-height: 1.2;
 }
 
 /* --- 3. Link Cleanup --- */
 a {
     text-decoration: none;
-    /* Removes the ugly default underline from links */
     color: inherit;
-    /* Links inherit the color of their parent element (e.g., #333) */
 }
 
 /* --- 4. List Cleanup (for navigation) --- */
 ul {
     list-style: none;
-    /* Removes the default bullet points from lists */
 }
 
 /* --- 5. Header Styling --- */
 header {
     background: #ffffff;
-    /* White background for the header */
     color: #333;
     padding: 1rem 0;
     border-bottom: 1px solid #ddd;
-    /* Subtle line below the header */
     position: sticky;
-    /* Makes the header stick to the top when scrolling */
     top: 0;
     z-index: 1000;
-    /* Ensures the navigation is always on top of other content */
 }
 
 /* A container to keep the nav content centered and spaced */
 nav {
     display: flex;
-    /* Activate Flexbox */
     justify-content: space-between;
-    /* Pushes the h1 (Name) to the left and the ul (links) to the right */
     align-items: center;
-    /* Vertically centers items */
     max-width: 1200px;
-    /* Limits the width of content for readability */
     margin: 0 auto;
-    /* Centers the content container */
     padding: 0 20px;
-    /* Padding on the sides */
 }
 
-/* Style the site title/name */
+/* Style the site title/name (Updated Color) */
 nav h1 {
     font-size: 1.8rem;
     font-weight: 700;
-    color: #2c3e50;
-    /* A dark, professional blue-gray */
+    color: #1a202c; /* Deep Navy/Black */
 }
 
 /* Style the list of navigation links */
 nav ul {
     display: flex;
-    /* Makes the <li> items sit side-by-side */
 }
 
 nav ul li {
     margin-left: 25px;
-    /* Spacing between each navigation link */
 }
 
 nav ul li a {
     font-weight: 500;
     padding: 5px 0;
     transition: color 0.3s ease;
-    /* Smooth transition for hover effect */
 }
 
-/* Hover effect for links */
+/* Hover effect for links (Updated Accent Color) */
 nav ul li a:hover {
-    color: #3498db;
-    /* A bright, professional blue on hover */
+    color: #00b4a4; /* Vibrant Teal Accent */
 }
 
 /* --- 6. Home Section (Hero) Styling --- */
 #home {
-    /* Full-width section styling */
     min-height: 80vh;
-    /* Takes up 80% of the viewport height */
     display: flex;
-    /* Activate Flexbox */
     flex-direction: column;
-    /* Stacks children vertically */
     justify-content: center;
-    /* Centers content vertically */
     align-items: center;
-    /* Centers content horizontally */
     text-align: center;
     padding: 80px 20px;
-    /* Padding for mobile safety */
 }
 
 /* Style the main title container */
@@ -123,18 +99,14 @@ nav ul li a:hover {
 .hero-content h2 {
     font-size: 1.5rem;
     color: #6c7a89;
-    /* Softer text color */
     margin-bottom: 10px;
     font-weight: 300;
 }
 
-/* The massive, impactful main title */
+/* The massive, impactful main title (Updated Color) */
 .hero-content h1 {
     font-size: 3.5rem;
-    /* Large font size */
-    font-weight: 800;
-    /* Extra bold */
-    color: #2c3e50;
+    color: #1a202c; /* Deep Navy/Black */
     line-height: 1.1;
     margin-bottom: 20px;
 }
@@ -157,24 +129,24 @@ nav ul li a:hover {
     align-items: center;
 }
 
+/* Certification H3 (Updated Accent Color) */
 .certifications h3 {
     font-size: 1.2rem;
-    color: #3498db;
+    color: #00b4a4; /* Vibrant Teal Accent */
     margin-bottom: 15px;
 }
 
 /* Styling for the image badges */
 .badge {
     width: 100px;
-    /* Standard size for a badge image */
     height: auto;
     margin: 0 10px 10px 10px;
     border-radius: 5px;
 }
 
-/* Styling for the Credly link */
+/* Styling for the Credly link (Updated Accent Color) */
 .certifications a {
-    color: #3498db;
+    color: #00b4a4; /* Vibrant Teal Accent */
     font-weight: 600;
     margin-top: 10px;
 }
@@ -186,34 +158,27 @@ nav ul li a:hover {
 /* --- 8. General Content Section Styling --- */
 .content-section {
     padding: 80px 20px;
-    /* Consistent vertical and horizontal padding */
     margin: 0 auto;
     max-width: 1200px;
-    /* Matches the width of the navigation */
     background-color: #ffffff;
-    /* White background for the content box */
     border-radius: 10px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-    /* Soft shadow for depth */
     margin-bottom: 40px;
-    /* Space between sections */
 }
 
 .content-section:nth-child(even) {
-    /* Optional: Alternate background color for visual separation */
     background-color: #fcfcfc;
 }
 
+/* H2 (Updated Color and Accent) */
 .content-section h2 {
     font-size: 2.2rem;
-    color: #2c3e50;
+    color: #1a202c; /* Deep Navy/Black */
     text-align: center;
     margin-bottom: 40px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #3498db;
-    /* Subtle blue underline */
+    border-bottom: 2px solid #00b4a4; /* Vibrant Teal Accent */
     display: inline-block;
-    /* Helps center the underline */
     width: auto;
     max-width: 80%;
     margin-left: auto;
@@ -223,7 +188,6 @@ nav ul li a:hover {
 /* --- 9. The Story Section Styling --- */
 .about-grid {
     display: grid;
-    /* Create three columns of equal width */
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
     margin-bottom: 40px;
@@ -233,19 +197,17 @@ nav ul li a:hover {
     background: #f7f7f7;
     padding: 25px;
     border-radius: 8px;
-    border-left: 5px solid #3498db;
-    /* Accent color on the left */
+    border-left: 5px solid #00b4a4; /* Vibrant Teal Accent */
     transition: transform 0.3s ease;
 }
 
 .story-path:hover {
     transform: translateY(-5px);
-    /* Lift effect on hover */
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
 .story-path h3 {
-    color: #2c3e50;
+    color: #1a202c; /* Deep Navy/Black */
     font-size: 1.4rem;
     margin-bottom: 15px;
 }
@@ -257,6 +219,54 @@ nav ul li a:hover {
     font-size: 1.1rem;
     padding-top: 20px;
     border-top: 1px dashed #ddd;
+}
+
+/* --- 10. Workday Case Studies Styling --- */
+.case-studies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.case-study {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+.case-study:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Case Study Header (Updated Color) */
+.case-study h3 {
+    background-color: #1a202c; /* Deep Navy/Black Header */
+    color: white;
+    padding: 15px;
+    font-size: 1.3rem;
+    margin-bottom: 0;
+}
+
+.study-detail {
+    padding: 20px;
+}
+
+.study-detail h4 {
+    color: #1a202c; /* Deep Navy/Black */
+    font-size: 1.1rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.study-detail p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 10px;
 }
 
 /* --- 11. Creative Archive Styling --- */
@@ -289,21 +299,19 @@ nav ul li a:hover {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-/* Specific colors for Behance (Orange/Blue) and ArtStation (Dark) */
+/* Specific colors for Behance (Updated) and ArtStation (Dark) */
 .behance {
-    background-color: #005cff;
-    /* Behance Blue */
+    background-color: #f96200; /* Behance Orange */
     color: white;
 }
 
 .behance:hover {
-    background-color: #004cdd;
+    background-color: #e55900;
     transform: translateY(-2px);
 }
 
 .artstation {
     background-color: #131416;
-    /* ArtStation Dark */
     color: white;
 }
 
@@ -322,16 +330,14 @@ nav ul li a:hover {
 
 .contact-details {
     flex: 1;
-    /* Takes up 1 part of the available space */
     padding: 20px;
     background: #f7f7f7;
     border-radius: 8px;
     height: fit-content;
-    /* Only takes up necessary height */
 }
 
 .contact-details h3 {
-    color: #2c3e50;
+    color: #1a202c; /* Deep Navy/Black */
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -345,8 +351,9 @@ nav ul li a:hover {
     line-height: 1.8;
 }
 
+/* Contact link (Updated Accent Color) */
 .contact-details a {
-    color: #3498db;
+    color: #00b4a4; /* Vibrant Teal Accent */
     font-weight: 500;
 }
 
@@ -357,11 +364,10 @@ nav ul li a:hover {
 /* Styling the Contact Form Wrapper */
 .contact-form-wrapper {
     flex: 2;
-    /* Takes up 2 parts of the available space (wider than details) */
 }
 
 .contact-form-wrapper h3 {
-    color: #2c3e50;
+    color: #1a202c; /* Deep Navy/Black */
     margin-bottom: 15px;
     font-size: 1.3rem;
 }
@@ -372,7 +378,6 @@ nav ul li a:hover {
 
 .form-group label {
     display: block;
-    /* Makes the label take up its own line */
     font-weight: 600;
     margin-bottom: 5px;
     color: #555;
@@ -387,24 +392,22 @@ nav ul li a:hover {
     border-radius: 5px;
     font-size: 1rem;
     box-sizing: border-box;
-    /* Ensures padding doesn't affect 100% width */
     transition: border-color 0.3s ease;
 }
 
+/* Input focus (Updated Accent Color) */
 .form-group input:focus,
 .form-group textarea:focus {
-    border-color: #3498db;
-    /* Blue border on focus */
+    border-color: #00b4a4; /* Vibrant Teal Accent */
     outline: none;
-    /* Removes the default browser focus outline */
 }
 
+/* Submit button (Updated Accent Color) */
 .submit-btn {
     display: block;
     width: 100%;
     padding: 15px;
-    background-color: #2ecc71;
-    /* Green submit button */
+    background-color: #00b4a4; /* Vibrant Teal Accent */
     color: white;
     border: none;
     border-radius: 5px;
@@ -415,7 +418,17 @@ nav ul li a:hover {
 }
 
 .submit-btn:hover {
-    background-color: #27ae60;
+    background-color: #008f82; /* Darker Teal for Hover */
+}
+
+/* --- 13. Footer Styling --- */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    margin-top: 50px;
 }
 
 /* --- 14. Media Queries: Adjustments for Tablets (Screen size up to 1000px) --- */
@@ -434,7 +447,7 @@ nav ul li a:hover {
     .case-studies-grid,
     .about-grid {
         /* This will let the grid items wrap onto new lines if necessary, 
-           but still try to maintain two columns */
+            but still try to maintain two columns */
         grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     }
 }
