@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharva Borkar - Creative Technologist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Atharva Borkar</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">The Story</a></li>
+                <li><a href="#workday-studies">Workday Case Studies</a></li>
+                <li><a href="#creative-archive">Creative Archive</a></li>
+                <li><a href="atharva_borkar_resume.pdf" download="AtharvaBorkar_Resume.pdf">Download Resume (PDF)</a>
+                </li>
+                <li><a href="#contact">Connect</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero-content">
+                <h2>Hello, I'm Atharva</h2>
+                <h1>Creative Technologist & Enterprise Data Expert.</h1>
+                <p>Bringing artistic insight to complex enterprise data solutions.</p>
+            </div>
+
+            <div class="certifications">
+                <h3>My Workday Certifications:</h3>
+                <img src="workday-pro-integrations-services-certification.png"
+                    alt="Workday Pro Integrations Services Certification" class="badge">
+                <a href="https://www.credly.com/badges/3d479d8f-247d-4e39-921f-5a74c63ce135/public_url">Workday Pro
+                    Integrations Services Certification</a>
+            </div>
+        </section>
+        <section id="about" class="content-section">
+            <h2>The Story: From Gaming Physics to Enterprise Data Flow</h2>
+            <div class="about-grid">
+                <div class="story-path">
+                    <h3>The Creative Foundation (Game Artist & B.Tech, Gaming Tech)</h3>
+                    <p>My technical journey began with a B.Tech in Computer Science, specializing in <strong>Gaming
+                            Technology</strong>. This discipline instilled a deep understanding of complex systems,
+                        physics, and performance optimization. My early experience as a <strong>3D Game Artist</strong>
+                        internship developed an acute eye for detail and the ability to visualize abstract structures,
+                        which directly informs my integration design today.</p>
+                </div>
+
+                <div class="story-path">
+                    <h3>The Analytical Pivot (Big Data Analyst & Transition)</h3>
+                    <p>Joining Accenture, I initially trained as a <strong>Big Data Analyst</strong>, mastering data
+                        ingestion, transformation, and large-scale analytical processing. This robust foundation in ETL
+                        (Extract, Transform, Load) provided the perfect transition point to the Workday Business Group,
+                        where the challenge is taking complex HCM data and making it flow seamlessly across the
+                        enterprise.</p>
+                </div>
+
+                <div class="story-path">
+                    <h3>The Enterprise Focus (Workday Expert)</h3>
+                    <p>I specialize in building resilient Workday integrations, proficient in <strong>Studio</strong>,
+                        <strong>EIBs</strong>, and <strong>Core Connectors (including CCTPP)</strong>. My work spans
+                        complex outbound payroll transformations (18+ countries), real-time API integrations, and
+                        enhancing business processes through Workday Extend and customized Studio triggers for access
+                        automation (e.g., Role/UBSG assignment). I am focused on delivering elegant data solutions that
+                        scale globally.
+                    </p>
+                </div>
+            </div>
+            <p class="about-quote">"The performance constraints of game engines taught me the necessity of highly
+                optimized code—a principle I apply to every Workday integration I build."</p>
+        </section>
+        <section id="workday-studies" class="content-section">
+            <h2>Workday Case Studies: Integrations in Action</h2>
+            <p>Showcasing three real-world examples of complex integration challenges and the custom Workday solutions I
+                designed and implemented.</p>
+
+            <div class="case-studies-grid">
+
+                <div class="case-study">
+                    <h3>Case Study 1: Global Payroll Data Harmonization (18 Countries)</h3>
+                    <div class="study-detail">
+                        <h4>Problem:</h4>
+                        <p>Standard Core Connector: Worker (CCW) files required complex, localized transformations and
+                            data filtering to meet the unique payroll intake requirements for 18 different countries and
+                            vendors, resulting in high operational overhead.</p>
+                        <h4>Solution:</h4>
+                        <p>Developed a single <strong>CCW + Studio</strong> integration assembly that uses conditional
+                            branching logic and dynamic MVEL scripting. The integration reads the CCW output, applies
+                            country-specific filtering and formatting rules, and generates the correct flat file payload
+                            for each specific vendor.</p>
+                        <h4>Result:</h4>
+                        <p>Successfully automated the payroll data generation for <strong>18 different
+                                countries</strong> using one integration, dramatically reducing operational effort and
+                            ensuring regulatory compliance through centralized data processing logic.</p>
+                    </div>
+                </div>
+
+                <div class="case-study">
+                    <h3>Case Study 2: Self-Service Access Automation and Approval</h3>
+                    <div class="study-detail">
+                        <h4>Problem:</h4>
+                        <p>Clients required a user-friendly, self-service mechanism for employees to request critical
+                            Workday security access (Roles or User-Based Security Groups (UBSGs)) with mandatory,
+                            pre-configured approvals.</p>
+                        <h4>Solution:</h4>
+                        <p>Built a <strong>Workday Extend App</strong> for the front-end request form. Upon submission
+                            and successful completion of the <strong>Workday Business Process (BP)</strong> approval
+                            matrix, a Studio integration was triggered to assign the requested Role/UBSG to the employee
+                            using the appropriate Workday Web Services.</p>
+                        <h4>Result:</h4>
+                        <p>Established a fully audited and automated <strong>Access Automation Tool</strong> within
+                            Workday, eliminating manual role assignments, ensuring security compliance, and providing a
+                            clean self-service experience for the client base.</p>
+                    </div>
+                </div>
+
+                <div class="case-study">
+                    <h3>Case Study 3: Real-Time Job Requisition Synchronization</h3>
+                    <div class="study-detail">
+                        <h4>Problem:</h4>
+                        <p>External applications consuming Job Requisition data needed near real-time updates for key
+                            changes (Cost Center, Position, Organization) to prevent data drift and manual
+                            reconciliation efforts.</p>
+                        <h4>Solution:</h4>
+                        <p>Integrated the data pull as a step within the Job Requisition Business Process. The step
+                            triggers a Studio integration to retrieve the latest data via a <strong>Custom
+                                Report</strong>, format it into the required JSON payload, and send it to an
+                            <strong>Azure endpoint</strong>. The integration was also configured to <strong>record the
+                                Azure response</strong> (success/failure) in Workday.
+                        </p>
+                        <h4>Result:</h4>
+                        <p>Achieved <strong>real-time synchronization</strong> of critical recruiting data, maintaining
+                            high data integrity between Workday and external systems, and providing a clear audit trail
+                            of integration success/failure within Workday itself.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="creative-archive" class="content-section">
+            <h2>Creative Archive: The Right Brain</h2>
+            <p class="section-description">My technical precision is rooted in my creative past. Explore my independent
+                work in 3D art, design, and personal projects.</p>
+
+            <div class="archive-links">
+                <a href="https://www.behance.net/atharvaborkar1" target="_blank" class="archive-btn behance">
+                    View My Behance Portfolio
+                </a>
+            </div>
+        </section>
+        <section id="contact" class="content-section">
+            <h2>Let's Connect</h2>
+            <p class="section-description">I'm always open to discussing new Workday challenges, technology trends, or
+                creative collaborations.</p>
+
+            <div class="contact-container">
+                <div class="contact-details">
+                    <h3>Professional Links</h3>
+                    <ul>
+                        <li>
+                            <a href="https://www.linkedin.com/in/atharva-borkar/" target="_blank">LinkedIn Profile</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/atharvaborkar00" target="_blank">GitHub/Code Repository</a>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Send Me a Quick Message</h3>
+                    <form id="contact-form" action="https://formspree.io/f/mwpgdwaz" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 Atharva Borkar. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
