@@ -16,13 +16,9 @@ body {
     color: #ABB2BF;
 }
 
-/* --- 2B. Heading Typography --- */
-h1,
-h2,
-h3,
-h4 {
-    font-family: 'Montserrat', sans-serif;
-    /* Montserrat for all titles */
+/* --- 2B. Heading Typography (UPDATED FONT) --- */
+h1, h2, h3, h4 {
+    font-family: 'Fira Code', monospace; /* Fira Code for all titles */
     line-height: 1.2;
 }
 
